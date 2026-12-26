@@ -1,0 +1,34 @@
+name: Update garden
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 23 * * *'
+  push:
+    paths:
+      - '.github/garden.py'
+      - '.github/workflows/garden.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-garden
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Read activity and draw snake
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/garden.py
+      - name: Save changed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/activity-*.svg assets/awards-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh contribution garden"
+            git push
+          fi
