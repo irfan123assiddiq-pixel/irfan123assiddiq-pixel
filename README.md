@@ -13,7 +13,7 @@ Click a heading to open or close it. The train and both cats have secrets, too.
 <details>
 <summary><picture><img align="middle" src="./assets/neon/about.gif" alt="About me" height="42"></picture></summary>
 
-**Character sheet**
+<picture><img align="middle" src="./assets/titles/profile.gif" alt="Character sheet" height="32"></picture>
 
 | | |
 |---|---|
@@ -34,7 +34,9 @@ Away from the keyboard, I’m usually listening to music or looking for a new pl
 <details>
 <summary><picture><img align="middle" src="./assets/neon/malang.gif" width="90%" alt="A cat watches the evening train pass through Malang."></picture></summary>
 
-**Malang Station · Night service**
+<picture><img align="middle" src="./assets/titles/train.gif" alt="Malang Station · Night service" height="32"></picture>
+
+*Night service*
 
 You found a ticket tucked under the bench. There’s a paw print where the conductor should have punched it.
 
@@ -59,7 +61,9 @@ You found a ticket tucked under the bench. There’s a paw print where the condu
 <details>
 <summary><picture><img align="middle" src="./assets/walk.gif" width="90%" alt="A little cat walks through the flowers."></picture></summary>
 
-**Achievement unlocked · Cat companion**
+<picture><img align="middle" src="./assets/titles/friend.gif" alt="Achievement unlocked · Cat companion" height="32"></picture>
+
+*Achievement unlocked*
 
 You stopped to pet the garden cat. It’s following you now.
 
@@ -91,31 +95,37 @@ In **RiskSense Credit**, I compare a feedforward neural network with XGBoost to 
 <details>
 <summary><picture><img align="middle" src="./assets/neon/quests.gif" alt="Side quests" height="42"></picture></summary>
 
-**Quest log**
+<picture><img align="middle" src="./assets/titles/quest.gif" alt="Quest log" height="32"></picture>
 
 - [x] Publish a Windows release of GestureCam
 - [x] Try two models for credit card default prediction
 - [ ] Explain how GestureCam tells two similar poses apart
 - [ ] Trace what happens when two Bitcoin blocks arrive at once
 
-Pick a question to see what I'm exploring.
+Pick a topic to see what I'm exploring.
 
 <details>
-<summary><strong>Bitcoin &amp; blockchain</strong> · What happens when two blocks arrive at once?</summary>
+<summary><picture><img align="middle" src="./assets/titles/chain.gif" alt="Bitcoin &amp; blockchain · What happens when two blocks arrive at once?" height="32"></picture></summary>
+
+**What happens when two blocks arrive at once?**
 
 I'm exploring how nodes check blocks independently and how they eventually agree on a shared transaction history.
 
 </details>
 
 <details>
-<summary><strong>Computer vision</strong> · Can a camera tell two similar gestures apart?</summary>
+<summary><picture><img align="middle" src="./assets/titles/vision.gif" alt="Computer vision · Can a camera tell two similar gestures apart?" height="32"></picture></summary>
+
+**Can a camera tell two similar gestures apart?**
 
 I'm curious about which clues matter most when a hand moves, the lighting changes, or someone steps away from the camera.
 
 </details>
 
 <details>
-<summary><strong>Machine learning</strong> · When is a simpler model enough?</summary>
+<summary><picture><img align="middle" src="./assets/titles/model.gif" alt="Machine learning · When is a simpler model enough?" height="32"></picture></summary>
+
+**When is a simpler model enough?**
 
 I like comparing the mistakes two models make on the same data, especially when their overall scores look similar.
 
@@ -143,7 +153,7 @@ Select the record player to open my Spotify profile.
 </picture>
 
 <details>
-<summary>How my garden trophies work</summary>
+<summary><picture><img align="middle" src="./assets/titles/trophy.gif" alt="How my garden trophies work" height="32"></picture></summary>
 
 These are personal milestones based on the past year of GitHub activity. A streak can end today or yesterday.
 
@@ -155,7 +165,7 @@ These are personal milestones based on the past year of GitHub activity. A strea
 </details>
 
 <details>
-<summary>Watch the snake collect my contributions</summary>
+<summary><picture><img align="middle" src="./assets/titles/snake.gif" alt="Watch the snake collect my contributions" height="32"></picture></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
@@ -169,7 +179,7 @@ These are personal milestones based on the past year of GitHub activity. A strea
 <details>
 <summary><picture><img align="middle" src="./assets/neon/note.gif" alt="Daily note" height="42"></picture></summary>
 
-**A little note for you**
+<picture><img align="middle" src="./assets/titles/letter.gif" alt="A little note for you" height="32"></picture>
 
 You don’t have to understand everything today. When I get stuck, I try to explain one line of code in my own words. Sometimes that’s enough to spot what I missed.
 
@@ -194,7 +204,9 @@ You don’t have to understand everything today. When I get stuck, I try to expl
   <img align="middle" width="90%" alt="Thanks for visiting. A little cat is asleep in the flowers." src="./assets/bye-light.gif">
 </picture></summary>
 
-**Secret ending · The last train home**
+<picture><img align="middle" src="./assets/titles/ending.gif" alt="Secret ending · The last train home" height="32"></picture>
+
+*The last train home*
 
 The cat made it back before you did. Under one paw is the other half of your ticket from Malang.
 
