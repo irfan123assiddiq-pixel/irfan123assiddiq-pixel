@@ -1,6 +1,7 @@
 """Build public activity artwork using the workflow's built-in token."""
 import os, json, urllib.request
 from pathlib import Path
+from datetime import date, datetime, timedelta, timezone
 
 def calendar():
     query = """query($login:String!){
@@ -109,8 +110,13 @@ def awards(cal,dark):
         line(x,162,('UNLOCKED' if v>=goal else f'{v} / {goal}') if cal else 'PENDING',18,muted)
     return ''.join(svg+['</svg>'])
 
-def update(data):
-    import random
+WIB = timezone(timedelta(hours=7))
+
+def update(data, now=None):
+    if now is None:
+        now = datetime.now(WIB)
+    today = now.astimezone(WIB).date()
+    # A fixed rotation keeps every run on the same WIB date identical.
     quotes=[
         "A good first version gives you a better question.",
         "Write the test you wish you had yesterday.",
@@ -120,14 +126,30 @@ def update(data):
         "Make the next step small enough to try today.",
         "The best feature might be a step you can remove."
     ]
-    for mode in ('dark','light'):
-        for key,func in [('activity',render),('awards',awards)]:
-            Path(f'assets/{key}-{mode}.svg').write_text(func(data,mode=='dark'),encoding='utf-8')
-    path=Path('README.md')
-    intro,rest=path.read_text(encoding='utf-8').split('<!-- note -->')
-    old,end=rest.split('<!-- /note -->')
-    quote=random.SystemRandom().choice([q for q in quotes if q not in old])
-    path.write_text(intro+'<!-- note -->\n> '+quote+'\n<!-- /note -->'+end,encoding='utf-8')
+    path = Path('README.md')
+    original = path.read_bytes().decode('utf-8')
+    start, stop = '<!-- note -->', '<!-- /note -->'
+    if original.count(start) != 1 or original.count(stop) != 1:
+        raise ValueError("Expected exactly one Daily Note section")
+    intro, rest = original.split(start)
+    _, end = rest.split(stop)
+    newline = '\r\n' if '\r\n' in original else '\n'
+    quote = quotes[(today - date(2026, 12, 23)).days % len(quotes)]
+    note = intro + start + newline + '> ' + quote + newline + stop + end
+    outputs = {path: note}
+    for mode in ('dark', 'light'):
+        for key, func in [('activity', render), ('awards', awards)]:
+            outputs[Path(f'assets/{key}-{mode}.svg')] = func(data, mode == 'dark')
 
-if __name__=='__main__':
+    changed = []
+    for target, content in outputs.items():
+        raw = content.encode('utf-8')
+        if not target.exists() or target.read_bytes() != raw:
+            target.write_bytes(raw)
+            changed.append(str(target))
+    print(f"{today} WIB | {data['totalContributions']} contributions")
+    print("Updated: " + ", ".join(changed) if changed else "No changes.")
+    return changed
+
+if __name__ == '__main__':
     update(calendar())
