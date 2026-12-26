@@ -8,10 +8,10 @@
   <img width="100%" alt="Learning something new. Building little tools. Sharing what I learn." src="./assets/hello-light.gif">
 </picture>
 
-Select a heading to open it. The train and both cats have secrets, too.
+Click a heading to open or close it. The train and both cats have secrets, too.
 
-<details open>
-<summary><img src="./assets/neon/about.gif" alt="About me" height="42"></summary>
+<details>
+<summary><picture><img align="middle" src="./assets/neon/about.gif" alt="About me" height="42"></picture></summary>
 
 **Character sheet**
 
@@ -32,7 +32,7 @@ Away from the keyboard, I’m usually listening to music or looking for a new pl
 </details>
 
 <details>
-<summary><img src="./assets/neon/malang.gif" width="90%" alt="A cat watches the evening train pass through Malang."></summary>
+<summary><picture><img align="middle" src="./assets/neon/malang.gif" width="90%" alt="A cat watches the evening train pass through Malang."></picture></summary>
 
 **Malang Station · Night service**
 
@@ -43,7 +43,7 @@ You found a ticket tucked under the bench. There’s a paw print where the condu
 </details>
 
 <details>
-<summary><img src="./assets/neon/tools.gif" alt="Toolbox" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/tools.gif" alt="Toolbox" height="42"></picture></summary>
 
 <img src="./assets/Python.svg" alt="Python" height="38"> <img src="./assets/Git.svg" alt="Git" height="38"> <img src="./assets/OpenCV.svg" alt="OpenCV" height="38"> <img src="./assets/NumPy.svg" alt="NumPy" height="38">
 
@@ -57,7 +57,7 @@ You found a ticket tucked under the bench. There’s a paw print where the condu
 </details>
 
 <details>
-<summary><img src="./assets/walk.gif" width="90%" alt="A little cat walks through the flowers."></summary>
+<summary><picture><img align="middle" src="./assets/walk.gif" width="90%" alt="A little cat walks through the flowers."></picture></summary>
 
 **Achievement unlocked · Cat companion**
 
@@ -68,7 +68,7 @@ You stopped to pet the garden cat. It’s following you now.
 </details>
 
 <details open>
-<summary><img src="./assets/neon/projects.gif" alt="Projects" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/projects.gif" alt="Projects" height="42"></picture></summary>
 
 [![Quest 01 · GestureCam · Open repository](./assets/quests/gesture.gif)](https://github.com/irfan123assiddiq-pixel/gesture-cam)
 
@@ -89,7 +89,7 @@ In **RiskSense Credit**, I compare a feedforward neural network with XGBoost to 
 </details>
 
 <details>
-<summary><img src="./assets/neon/quests.gif" alt="Side quests" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/quests.gif" alt="Side quests" height="42"></picture></summary>
 
 **Quest log**
 
@@ -124,7 +124,7 @@ I like comparing the mistakes two models make on the same data, especially when 
 </details>
 
 <details open>
-<summary><img src="./assets/neon/music.gif" alt="Listening room" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/music.gif" alt="Listening room" height="42"></picture></summary>
 
 [![Open my Spotify profile](./assets/music.gif)](https://open.spotify.com/user/316g7ujy4vwlgmhzautitmngr7dy)
 
@@ -135,7 +135,7 @@ Select the record player to open my Spotify profile.
 </details>
 
 <details open>
-<summary><img src="./assets/neon/activity.gif" alt="Activity" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/activity.gif" alt="Activity" height="42"></picture></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/awards-dark.svg">
@@ -167,7 +167,7 @@ These are personal milestones based on the past year of GitHub activity. A strea
 </details>
 
 <details>
-<summary><img src="./assets/neon/note.gif" alt="Daily note" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/note.gif" alt="Daily note" height="42"></picture></summary>
 
 **A little note for you**
 
@@ -180,7 +180,7 @@ You don’t have to understand everything today. When I get stuck, I try to expl
 </details>
 
 <details open>
-<summary><img src="./assets/neon/social.gif" alt="Find me" height="42"></summary>
+<summary><picture><img align="middle" src="./assets/neon/social.gif" alt="Find me" height="42"></picture></summary>
 
 <a href="https://www.instagram.com/1rfann.a/"><img src="./assets/neon/instagram.gif" alt="Instagram" height="42"></a> <a href="https://www.linkedin.com/in/irfan-assiddiq-60aa86373/"><img src="./assets/neon/linkedin.gif" alt="LinkedIn" height="42"></a> <a href="https://tiktok.com/@1rfann.a"><img src="./assets/neon/tiktok.gif" alt="TikTok" height="42"></a>
 
@@ -191,7 +191,7 @@ You don’t have to understand everything today. When I get stuck, I try to expl
 <details>
 <summary><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bye-dark.gif">
-  <img width="90%" alt="Thanks for visiting. A little cat is asleep in the flowers." src="./assets/bye-light.gif">
+  <img align="middle" width="90%" alt="Thanks for visiting. A little cat is asleep in the flowers." src="./assets/bye-light.gif">
 </picture></summary>
 
 **Secret ending · The last train home**
