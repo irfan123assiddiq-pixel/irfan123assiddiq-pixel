@@ -75,7 +75,7 @@ These are personal milestones based on the past year of GitHub activity. A strea
 ### 📝 A note from my desk
 
 <!-- note -->
-> A clear variable name is a tiny act of kindness.
+> Read the error twice. Change one thing.
 <!-- /note -->
 
 ## 💌 Say hello
