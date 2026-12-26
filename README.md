@@ -8,35 +8,95 @@
   <img width="100%" alt="Learning something new. Building little tools. Sharing what I learn." src="./assets/hello-light.gif">
 </picture>
 
-## <img src="./assets/neon/about.gif" alt="About me" height="42">
+Select a heading to open it. The train and both cats have secrets, too.
 
-I'm **Muhammad Irfan Assiddiq**, an Informatics student at Universitas Muhammadiyah Malang. I live in Malang, Indonesia.
+<details open>
+<summary><img src="./assets/neon/about.gif" alt="About me" height="42"></summary>
 
-I like making small tools I can try out right away. Away from my keyboard, I'm usually listening to music or looking for a new place to eat.
+**Character sheet**
+
+| | |
+|---|---|
+| Name | Muhammad Irfan Assiddiq |
+| Class | Informatics student at Universitas Muhammadiyah Malang |
+| Home | Malang, Indonesia |
+| Main language | Python |
+| Level | Beginner |
+
+I’m learning to code by making things I can try on my own laptop. My favorite test so far is raising both hands and watching a sticker land on my head.
+
+Away from the keyboard, I’m usually listening to music or looking for a new place to eat.
 
 [Browse my repositories](https://github.com/irfan123assiddiq-pixel?tab=repositories)
 
-<img src="./assets/neon/malang.gif" width="100%" alt="A cat watches the evening train pass through Malang.">
+</details>
 
-## <img src="./assets/neon/tools.gif" alt="Toolbox" height="42">
+<details>
+<summary><img src="./assets/neon/malang.gif" width="90%" alt="A cat watches the evening train pass through Malang."></summary>
+
+**Malang Station · Night service**
+
+You found a ticket tucked under the bench. There’s a paw print where the conductor should have punched it.
+
+*One passenger · Window seat · Next stop: the garden*
+
+</details>
+
+<details>
+<summary><img src="./assets/neon/tools.gif" alt="Toolbox" height="42"></summary>
 
 <img src="./assets/Python.svg" alt="Python" height="38"> <img src="./assets/Git.svg" alt="Git" height="38"> <img src="./assets/OpenCV.svg" alt="OpenCV" height="38"> <img src="./assets/NumPy.svg" alt="NumPy" height="38">
 
-I also work with **MediaPipe**, **Pillow** and **XGBoost**.
+| What I’m practicing | Tools |
+|---|---|
+| Reading webcam frames and tracking hands | Python, OpenCV, MediaPipe |
+| Positioning stickers on a frame | NumPy, Pillow |
+| Comparing prediction models | XGBoost, feedforward neural networks |
+| Keeping track of my changes | Git |
 
-<img src="./assets/walk.gif" width="100%" alt="A little cat walks through the flowers.">
+</details>
 
-## <img src="./assets/neon/projects.gif" alt="Projects" height="42">
+<details>
+<summary><img src="./assets/walk.gif" width="90%" alt="A little cat walks through the flowers."></summary>
 
-**[GestureCam](https://github.com/irfan123assiddiq-pixel/gesture-cam)** · Turn a hand pose into a sticker that follows your head.
+**Achievement unlocked · Cat companion**
+
+You stopped to pet the garden cat. It’s following you now.
+
+*Hint: look for the same cat at the end of the page.*
+
+</details>
+
+<details open>
+<summary><img src="./assets/neon/projects.gif" alt="Projects" height="42"></summary>
+
+[![Quest 01 · GestureCam · Open repository](./assets/quests/gesture.gif)](https://github.com/irfan123assiddiq-pixel/gesture-cam)
+
+In **GestureCam**, you can record a hand pose and assign it a sticker. Repeat the pose on camera and the sticker follows your head.
 
 <img src="./assets/gesture.gif" width="240" alt="A cat raises both paws to trigger a heart sticker.">
 
 *Animated illustration* · [See the actual app](https://github.com/irfan123assiddiq-pixel/gesture-cam/blob/main/docs/gesturecam.jpg) · [Windows release](https://github.com/irfan123assiddiq-pixel/gesture-cam/releases/latest)
 
-**[RiskSense Credit](https://github.com/irfan123assiddiq-pixel/risksense-credit)** · Explore credit card default prediction with a neural network and XGBoost.
+I built this with AI assistance. I’m now learning how the app reads a frame, recognizes a pose and decides where to place the sticker.
 
-## <img src="./assets/neon/quests.gif" alt="Side quests" height="42">
+[![Quest 02 · RiskSense Credit · Open repository](./assets/quests/risk.gif)](https://github.com/irfan123assiddiq-pixel/risksense-credit)
+
+In **RiskSense Credit**, I compare a feedforward neural network with XGBoost to predict credit card default. One question I’m exploring is how often each model misses an actual default.
+
+[Open the project](https://github.com/irfan123assiddiq-pixel/risksense-credit)
+
+</details>
+
+<details>
+<summary><img src="./assets/neon/quests.gif" alt="Side quests" height="42"></summary>
+
+**Quest log**
+
+- [x] Publish a Windows release of GestureCam
+- [x] Try two models for credit card default prediction
+- [ ] Explain how GestureCam tells two similar poses apart
+- [ ] Trace what happens when two Bitcoin blocks arrive at once
 
 Pick a question to see what I'm exploring.
 
@@ -61,18 +121,21 @@ I like comparing the mistakes two models make on the same data, especially when 
 
 </details>
 
-## <img src="./assets/neon/music.gif" alt="Listening room" height="42">
+</details>
+
+<details open>
+<summary><img src="./assets/neon/music.gif" alt="Listening room" height="42"></summary>
 
 [![Open my Spotify profile](./assets/music.gif)](https://open.spotify.com/user/316g7ujy4vwlgmhzautitmngr7dy)
 
+Select the record player to open my Spotify profile.
+
 <!-- live-music -->
 
-## <img src="./assets/neon/activity.gif" alt="Activity" height="42">
+</details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img width="100%" alt="Contributions, active days and daily peak over the past year. A snake collects the active days." src="./assets/activity-light.svg">
-</picture>
+<details open>
+<summary><img src="./assets/neon/activity.gif" alt="Activity" height="42"></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/awards-dark.svg">
@@ -91,19 +154,52 @@ These are personal milestones based on the past year of GitHub activity. A strea
 
 </details>
 
-## <img src="./assets/neon/note.gif" alt="Daily note" height="42">
+<details>
+<summary>Watch the snake collect my contributions</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img width="100%" alt="Contributions, active days and daily peak over the past year. A snake collects the active days." src="./assets/activity-light.svg">
+</picture>
+
+</details>
+
+</details>
+
+<details>
+<summary><img src="./assets/neon/note.gif" alt="Daily note" height="42"></summary>
+
+**A little note for you**
+
+You don’t have to understand everything today. When I get stuck, I try to explain one line of code in my own words. Sometimes that’s enough to spot what I missed.
 
 <!-- note -->
 > Read the error twice. Change one thing.
 <!-- /note -->
 
-## <img src="./assets/neon/social.gif" alt="Find me" height="42">
+</details>
+
+<details open>
+<summary><img src="./assets/neon/social.gif" alt="Find me" height="42"></summary>
 
 <a href="https://www.instagram.com/1rfann.a/"><img src="./assets/neon/instagram.gif" alt="Instagram" height="42"></a> <a href="https://www.linkedin.com/in/irfan-assiddiq-60aa86373/"><img src="./assets/neon/linkedin.gif" alt="LinkedIn" height="42"></a> <a href="https://tiktok.com/@1rfann.a"><img src="./assets/neon/tiktok.gif" alt="TikTok" height="42"></a>
 
 ![README views](https://komarev.com/ghpvc/?username=irfan123assiddiq-pixel&label=README%20views&color=8257aa&style=flat)
 
-<picture>
+</details>
+
+<details>
+<summary><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bye-dark.gif">
-  <img width="100%" alt="Thanks for visiting. A little cat is asleep in the flowers." src="./assets/bye-light.gif">
-</picture>
+  <img width="90%" alt="Thanks for visiting. A little cat is asleep in the flowers." src="./assets/bye-light.gif">
+</picture></summary>
+
+**Secret ending · The last train home**
+
+The cat made it back before you did. Under one paw is the other half of your ticket from Malang.
+
+You leave the porch light on and close the gate quietly. Thanks for visiting my garden.
+
+[Take the first train back](https://github.com/irfan123assiddiq-pixel)
+
+</details>
