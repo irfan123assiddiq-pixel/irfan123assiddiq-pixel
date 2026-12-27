@@ -184,7 +184,7 @@ These are personal milestones based on the past year of GitHub activity. A strea
 You don’t have to understand everything today. When I get stuck, I try to explain one line of code in my own words. Sometimes that’s enough to spot what I missed.
 
 <!-- note -->
-> A clear variable name is a tiny act of kindness.
+> Make the next step small enough to try today.
 <!-- /note -->
 
 </details>
