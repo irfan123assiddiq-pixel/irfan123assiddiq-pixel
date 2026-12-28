@@ -66,22 +66,25 @@ def render(cal,dark):
                         path.append((x,y))
         path.append((x+1,y))
         dur=max(10,len(path)*0.105)
+        # Leave time for the tail to finish even on short calendars.
+        segments = 6
+        travel = min(.90, .99 * len(path) / (len(path) + segments - 1))
         for (a,b),v in cells.items():
             color=colors[sum(v>=z for z in (1,3,6,10))]
             svg.append(f'<rect x="{left+16*a-6}" y="{69+16*b}" width="12" height="12" rx="2" fill="#{color}">')
             if v:
-                p=path.index((a,b))/len(path)*.90
+                p=path.index((a,b))/len(path)*travel
                 svg.append(f'<animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;{p:.5f};{p+.003:.5f};0.94;1" dur="{dur}s" repeatCount="indefinite"/>')
             svg.append('</rect>')
         coords=';'.join(f'{left+16*a} {75+16*b}' for a,b in path)
-        for i in reversed(range(6)):
+        for i in reversed(range(segments)):
             body=f'<rect x="-7" y="-7" width="14" height="14" rx="4" fill="#{snake}"/>'
             if i==0:
                 body+='<path d="M-4 -3h2v4h-2zM2 -3h2v4H2z" fill="#302038"/>'
             # Use a single repeating timeline so the tail stays aligned after a loop.
             pts=coords.split(';')
-            vals=';'.join([pts[0]]*i+pts+[pts[-1]]*(6-i))
-            timing=';'.join([f'{j*.90/len(path):.6f}' for j in range(len(path)+6)]+['1'])
+            vals=';'.join([pts[0]]*i+pts+[pts[-1]]*(segments-i))
+            timing=';'.join([f'{j*travel/len(path):.6f}' for j in range(len(path)+segments)]+['1'])
             svg.append(f'<g opacity="{1-i*.11}" transform="translate({pts[0]})">{body}<animateTransform attributeName="transform" type="translate" values="{vals};{pts[-1]}" keyTimes="{timing}" dur="{dur}s" repeatCount="indefinite"/></g>')
         label(480,208,'PAST YEAR  /  GITHUB ACTIVITY',16)
     return '\n'.join(svg+['</svg>'])
