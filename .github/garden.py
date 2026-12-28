@@ -6,6 +6,10 @@ from datetime import date, datetime, timedelta, timezone
 def calendar():
     query = """query($login:String!){
       user(login:$login){
+        repositories(first:100, privacy:PUBLIC, isFork:false, ownerAffiliations:[OWNER]){
+          nodes{primaryLanguage{name}}
+          pageInfo{hasNextPage}
+        }
         contributionsCollection{
           contributionCalendar{
             totalContributions weeks{contributionDays{weekday contributionCount}}
@@ -20,7 +24,14 @@ def calendar():
         result=json.load(response)
     if result.get('errors'):
         raise RuntimeError(result['errors'][0]['message'])
-    return result['data']['user']['contributionsCollection']['contributionCalendar']
+    user = result['data']['user']
+    cal = user['contributionsCollection']['contributionCalendar']
+    repos = user['repositories']
+    from collections import Counter
+    if not repos['pageInfo']['hasNextPage']:
+        cal['mix'] = dict(Counter(node['primaryLanguage']['name']
+                                  for node in repos['nodes'] if node and node['primaryLanguage']))
+    return cal
 
 def render(cal,dark):
     bg,fg,snake,colors=(
@@ -135,12 +146,21 @@ def update(data, now=None):
     _, end = rest.split(stop)
     newline = '\r\n' if '\r\n' in original else '\n'
     quote = quotes[(today - date(2026, 12, 23)).days % len(quotes)]
-    note = intro + start + newline + '> ' + quote + newline + stop + end
-    outputs = {path: note}
+    from nocturne import daily
+    from html import escape
+    picture = f'<picture><img width="100%" src="./assets/nocturne/daily.svg" alt="Daily note — {escape(quote)}"></picture>'
+    note = intro + start + newline + picture + newline + stop + end
+    outputs = {path: note, Path('assets/nocturne/daily.svg'): daily(quote)}
     for mode in ('dark', 'light'):
         for key, func in [('activity', render), ('awards', awards)]:
             outputs[Path(f'assets/{key}-{mode}.svg')] = func(data, mode == 'dark')
 
+    # Render the nocturne panel without touching any of the original art.
+    if data.get('mix'):
+        from nocturne import update_panel
+        outputs[Path('assets/nocturne/calendar.svg')] = update_panel(data, records, data['mix'])
+    else:
+        print("No complete language sample. Keeping the previous nocturne panel.")
     changed = []
     for target, content in outputs.items():
         raw = content.encode('utf-8')
