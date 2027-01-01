@@ -9,7 +9,7 @@
 <picture><img width="100%" src="./assets/nocturne/tools.svg" alt="Python, TypeScript, Java, Rust, OpenCV, MediaPipe, NumPy, Tauri, Git and Vite"></picture><br>
 
 <!-- note -->
-<picture><img width="100%" src="./assets/nocturne/daily.svg" alt="Daily note — If the bug is shy, give it a smaller place to hide."></picture>
+<picture><img width="100%" src="./assets/nocturne/daily.svg" alt="Daily note — Read the error twice. Change one thing."></picture>
 <!-- /note -->
 
 <a href="https://www.linkedin.com/in/irfan-assiddiq-60aa86373/"><picture><img width="24%" src="./assets/nocturne/linkedin.svg" alt="LinkedIn"></picture></a><a href="https://www.instagram.com/1rfann.a/"><picture><img width="24%" src="./assets/nocturne/instagram.svg" alt="Instagram"></picture></a><a href="https://open.spotify.com/user/316g7ujy4vwlgmhzautitmngr7dy"><picture><img width="24%" src="./assets/nocturne/spotify.svg" alt="Spotify"></picture></a><a href="https://tiktok.com/@1rfann.a"><picture><img width="24%" src="./assets/nocturne/tiktok.svg" alt="TikTok"></picture></a><br>
